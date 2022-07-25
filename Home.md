@@ -20,5 +20,5 @@
 * Header a další komponenty je třeba dostylovat
 
 # Co se nepovedlo
-* Projekt jsem vytvářel ve svém školním depozitáři a nezavedl jsem v project issues a řídil jsem se svým checklistem - pojmenování commitů je špatné (např.: "design changes")
+* Projekt jsem vytvářel ve svém školním repozitáři, nezavedl jsem project issues (řídil jsem se svým checklistem) a pojmenování commitů je špatné (např.: "design changes")
 * Jelikož jsem použil knihovnu Formik, tak jsem nepřidal Markdown editor třetí strany - úspěšně jsem ho původně zakomponoval, ale z hlediska UX (při onChange eventu byl editor "zasekaný") jsem ho odstranil a ponechal pouze textarea
